@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "book-1",
+      "description": "Cover for The Crimson Cipher",
+      "imageUrl": "https://images.unsplash.com/photo-1676976196886-c785a3ecd083?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkZXRlY3RpdmUlMjBub3ZlbHxlbnwwfHx8fDE3NjA3NTk1NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "detective novel"
+    },
+    {
+      "id": "book-2",
+      "description": "Cover for Echoes of Aethel",
+      "imageUrl": "https://images.unsplash.com/photo-1534447677768-be436bb09401?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmYW50YXN5JTIwbGFuZHNjYXBlfGVufDB8fHx8MTc2MDczMjY4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy landscape"
+    },
+    {
+      "id": "book-3",
+      "description": "Cover for Star-Crossed Synchronicity",
+      "imageUrl": "https://images.unsplash.com/photo-1754851348758-564daaf750e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2NpLWZpJTIwc3BhY2VzY2FwZXxlbnwwfHx8fDE3NjA3NTk1NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sci-fi spacescape"
+    },
+    {
+      "id": "book-4",
+      "description": "Cover for The Last Bastion",
+      "imageUrl": "https://images.unsplash.com/photo-1615819265281-22012a785999?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXN0bGUlMjByZWJlbGxpb258ZW58MHx8fHwxNzYwNzU5NTc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "castle rebellion"
+    },
+    {
+      "id": "book-5",
+      "description": "Cover for Solara's Embrace",
+      "imageUrl": "https://images.unsplash.com/photo-1719976241348-cfec864376fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx1dG9waWFuJTIwY2l0eXxlbnwwfHx8fDE3NjA3NTk1NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "utopian city"
+    },
+    {
+      "id": "book-6",
+      "description": "Cover for The Gilded Cage",
+      "imageUrl": "https://images.unsplash.com/photo-1617621308849-94d0f89ae68b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkeXN0b3BpYW4lMjBzb2NpZXR5fGVufDB8fHx8MTc2MDc1OTU3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dystopian society"
+    },
+    {
+      "id": "book-7",
+      "description": "Cover for Whispers in the Fog",
+      "imageUrl": "https://images.unsplash.com/photo-1626076597447-45555dfe4fc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxub2lyJTIwbXlzdGVyeXxlbnwwfHx8fDE3NjA3NTk1NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "noir mystery"
+    },
+    {
+      "id": "book-8",
+      "description": "Cover for The Dragon's Gambit",
+      "imageUrl": "https://images.unsplash.com/photo-1748227869074-17f880d99f17?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxlcGljJTIwZmFudGFzeXxlbnwwfHx8fDE3NjA3NTk1NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "epic fantasy"
+    },
+    {
+      "id": "book-9",
+      "description": "Cover for Project Chimera",
+      "imageUrl": "https://images.unsplash.com/photo-1551771685-c367c9127a03?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjeWJlcnB1bmslMjBjaXR5fGVufDB8fHx8MTc2MDczMzY0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyberpunk city"
+    },
+    {
+      "id": "book-10",
+      "description": "Cover for The People's Decree",
+      "imageUrl": "https://images.unsplash.com/photo-1675530182918-ece05c787480?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZXZvbHV0aW9uYXJ5JTIwcHJvcGFnYW5kYXxlbnwwfHx8fDE3NjA3NTk1NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "revolutionary propaganda"
+    },
+    {
+      "id": "book-11",
+      "description": "Cover for The Verdant Sanctuary",
+      "imageUrl": "https://images.unsplash.com/photo-1722463924912-b46540fd55cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsdXNoJTIwdXRvcGlhfGVufDB8fHx8MTc2MDc1OTU3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lush utopia"
+    },
+    {
+      "id": "book-12",
+      "description": "Cover for The Clockwork Conspiracy",
+      "imageUrl": "https://images.unsplash.com/photo-1542498654-ddaa225d12c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdGVhbXB1bmslMjBkZXRlY3RpdmV8ZW58MHx8fHwxNzYwNzU5NTc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "steampunk detective"
+    }
+  ]
 }
