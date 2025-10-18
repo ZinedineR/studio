@@ -6,7 +6,7 @@ import { GenreIcon } from './genre-icon';
 
 export function BookCard({ book }: { book: BookWithImage }) {
   return (
-    <Card className="flex flex-col overflow-hidden h-full transition-all hover:shadow-lg hover:-translate-y-1">
+    <Card className="flex flex-col overflow-hidden h-full transition-all hover:shadow-lg hover:-translate-y-1 cursor-pointer">
       <CardHeader className="p-0">
         <div className="relative aspect-[2/3] w-full">
           <Image
