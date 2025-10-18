@@ -13,10 +13,12 @@ import { Button } from './ui/button';
 import { PanelLeft } from 'lucide-react';
 import { useIsMobile } from '@/hooks/use-mobile';
 import { Separator } from './ui/separator';
+import type { MoodBasedBookRecommendationsOutput } from '@/ai/flows/mood-based-book-recommendations';
+import type { PersonalizedBookRecommendationsOutput } from '@/ai/flows/personalized-book-recommendations';
 
 export function HomePage({ initialBooks }: { initialBooks: BookWithImage[] }) {
-  const [moodState, setMoodState] = useState<{ recommendations: string[] } | null>(null);
-  const [personalizedState, setPersonalizedState] = useState<{ recommendations: string[] } | null>(null);
+  const [moodState, setMoodState] = useState<MoodBasedBookRecommendationsOutput | null>(null);
+  const [personalizedState, setPersonalizedState] = useState<PersonalizedBookRecommendationsOutput | null>(null);
   const [isMoodPending, startMoodTransition] = useTransition();
   const [isPersonalizedPending, startPersonalizedTransition] = useTransition();
 

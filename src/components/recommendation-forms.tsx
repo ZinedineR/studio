@@ -66,7 +66,7 @@ export function RecommendationForms({ onMoodSubmit, onPersonalizedSubmit, isMood
                   render={({ field }) => (
                     <FormItem>
                       <FormLabel>How are you feeling today?</FormLabel>
-                      <Select onValueChange={field.onChange} defaultValue={field.value}>
+                      <Select onValueChange={field.onChange} defaultValue={field.value} name={field.name}>
                         <FormControl>
                           <SelectTrigger>
                             <SelectValue placeholder="Select a mood" />
