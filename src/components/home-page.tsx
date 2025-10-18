@@ -40,7 +40,7 @@ export function HomePage({ initialBooks }: { initialBooks: BookWithImage[] }) {
     });
   }, [initialBooks, filters]);
 
-  const handleMoodSubmit = (data: FormData) => {
+  const handleMoodSubmit = async (data: FormData) => {
     startMoodTransition(async () => {
       const result = await getMoodRecommendations(data);
       if (result) {
@@ -49,7 +49,7 @@ export function HomePage({ initialBooks }: { initialBooks: BookWithImage[] }) {
     });
   };
 
-  const handlePersonalizedSubmit = (data: FormData) => {
+  const handlePersonalizedSubmit = async (data: FormData) => {
     startPersonalizedTransition(async () => {
       const result = await getPersonalizedRecommendations(data);
       if(result) {
